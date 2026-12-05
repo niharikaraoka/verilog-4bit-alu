@@ -9,9 +9,7 @@ module alu (
 
 always @(*) begin
 
-    // Default values
-    result = 4'b0000;
-    carry_out = 1'b0;
+    
 
     case (opcode)
 
